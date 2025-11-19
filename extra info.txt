@@ -1,0 +1,12 @@
+The UserInputValidator is a class that performs data validation on a list of user inputs.
+
+1. The method validade_positive_integers take a list of strings as parameter.
+2. valid_numbers will be the new list to store only the positive integers.
+3. run a for loop on the list of strings to check which item isdigit 
+4. if the item isdigit the value is converted to a integer int(value) 
+   (example the string_list has "5", the forloop confirm that "5" is digit and then int(5) )
+5.after conveting the value to integer if the value is > 0( positive integer)
+  the Value is appended to the new list valid_numbers
+6. it returns the new list
+7. A message is displayed using  validation_method confirming the validation
+   display the old list and the new list.
